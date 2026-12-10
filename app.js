@@ -56,6 +56,42 @@ const productos = [
     precio: 92000,
     img: "img/bolso-2.jpeg"
   }
+  ,{
+    id: 7,
+    nombre: "Bolso Estilo Instagram 3",
+    categoria: "manos-libres",
+    etiqueta: "Destacado",
+    descripcion: "Modelo de la colección de LIA STORE.",
+    precio: 65000,
+    img: "img/bolso-3.jpeg"
+  }
+  ,{
+    id: 8,
+    nombre: "Bolso Estilo Instagram 4",
+    categoria: "manos-libres",
+    etiqueta: "Destacado",
+    descripcion: "Modelo de la colección de LIA STORE.",
+    precio: 80000,
+    img: "img/bolso-4.jpeg"
+  }
+  ,{
+    id: 9,
+    nombre: "Bolso Estilo Instagram 5",
+    categoria: "manos-libres",
+    etiqueta: "Destacado",
+    descripcion: "Modelo de la colección de LIA STORE.",
+    precio: 70000,
+    img: "img/bolso-5.jpeg"
+  }
+  ,{
+    id: 10,
+    nombre: "Bolso Estilo Instagram 6",
+    categoria: "manos-libres",
+    etiqueta: "Destacado",
+    descripcion: "Modelo de la colección de LIA STORE.",
+    precio: 95000,
+    img: "img/bolso-6.jpeg"
+  }
 ];
 
 let carrito = cargarCarrito();
