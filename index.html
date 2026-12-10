@@ -3,29 +3,82 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>LIA-STORE | Bolsos Exclusivos</title>
-  <link rel="stylesheet" href="styles.css">
+  <title>LIA STORE | Bolsos &amp; Accesorios</title>
+  <link rel="stylesheet" href="style.css">
 </head>
 <body>
 
-  <!-- Barra de navegación -->
-  <header class="navbar">
-    <div class="logo">LIA-STORE</div>
-    <button id="open-cart-btn" class="cart-btn">
-      Carrito (<span id="cart-count">0</span>)
-    </button>
+  <div class="announcement">
+    <span>LIA STORE</span> · Encuéntranos en Instagram como <span>@lia_store46</span> · Pide directo por WhatsApp
+  </div>
+
+  <header class="header">
+    <div class="nav-wrap">
+      <a href="#" class="brand">
+        <img src="logo-lia.png" alt="Logo Lia STORE" class="brand-logo">
+        <span class="brand-name">LIA STORE</span>
+      </a>
+
+      <ul class="nav-menu">
+        <li><a href="#coleccion">Colección</a></li>
+        <li><a href="#nosotros">Cómo comprar</a></li>
+      </ul>
+
+      <button id="open-cart-btn" class="cart-trigger">
+        Carrito <span id="cart-count" class="cart-pill">0</span>
+      </button>
+    </div>
   </header>
 
-  <!-- Banner Principal -->
   <section class="hero">
-    <h1>Encuentra el bolso ideal para tu estilo</h1>
-    <p>Diseños exclusivos, elegantes y versátiles para cada ocasión.</p>
-    <a href="#catalogo" class="btn-primary">Ver Colección</a>
+    <div class="hero-grid">
+      <div>
+        <span class="eyebrow">Estilo &amp; Encanto</span>
+        <h1>Bolsos que combinan con <em>tu esencia</em></h1>
+        <p class="hero-copy">
+          Explora diferentes estilos de bolsos y carteras pensados para acompañarte todos los días.
+          Arma tu carrito y envíalo listo al WhatsApp de Lia STORE.
+        </p>
+
+        <div class="hero-btns">
+          <a href="#coleccion" class="btn-primary">Ver Bolsos</a>
+          <a href="#nosotros" class="btn-secondary">Cómo pedir</a>
+        </div>
+
+        <div class="hero-stats">
+          <div>
+            <strong>Varios estilos</strong>
+            <span>Clásicos, urbanos y de gala</span>
+          </div>
+          <div>
+            <strong>Pedido directo</strong>
+            <span>Finaliza en WhatsApp con un clic</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="showcase-card">
+        <img src="logo-lia.png" alt="Logo de Lia STORE" class="showcase-logo">
+        <p class="showcase-text">
+          Diseños seleccionados para complementar tu outfit diario y especial.
+        </p>
+        <div class="showcase-foot">
+          <strong>LIA STORE</strong>
+          <span>@lia_store46</span>
+        </div>
+      </div>
+    </div>
   </section>
 
-  <!-- Filtros y Catálogo -->
-  <main id="catalogo" class="container">
-    <div class="filters">
+  <main id="coleccion" class="section">
+    <div class="section-top">
+      <div>
+        <h2>Catálogo de Bolsos</h2>
+        <p>Filtra por estilo y agrega los modelos que quieras a tu pedido</p>
+      </div>
+    </div>
+
+    <div class="filter-bar">
       <button class="filter-btn active" data-category="todos">Todos</button>
       <button class="filter-btn" data-category="manos-libres">Manos Libres</button>
       <button class="filter-btn" data-category="tote">Tote Bags</button>
@@ -33,35 +86,55 @@
       <button class="filter-btn" data-category="fiesta">Fiesta</button>
     </div>
 
-    <div id="products-grid" class="products-grid">
-      <!-- Los productos se cargan dinámicamente desde app.js -->
-    </div>
+    <div id="products-grid" class="grid"></div>
   </main>
 
-  <!-- Panel lateral del Carrito -->
-  <aside id="cart-drawer" class="cart-drawer">
-    <div class="cart-header">
-      <h2>Tu Carrito</h2>
-      <button id="close-cart-btn" class="close-btn">&times;</button>
+  <section id="nosotros" class="value-band">
+    <div class="value-grid">
+      <div class="value-box">
+        <h3>1. Elige tu modelo</h3>
+        <p>Revisa los estilos disponibles y filtra según la ocasión o el tamaño que prefieras.</p>
+      </div>
+      <div class="value-box">
+        <h3>2. Arma tu carrito</h3>
+        <p>Suma los bolsos que te gusten y revisa el resumen con tu total calculado.</p>
+      </div>
+      <div class="value-box">
+        <h3>3. Pide por WhatsApp</h3>
+        <p>Envía el detalle del pedido en un clic para coordinar disponibilidad, pago y envío.</p>
+      </div>
     </div>
-    
-    <div id="cart-items" class="cart-items">
-      <p class="empty-msg">Tu carrito está vacío.</p>
+  </section>
+
+  <aside id="cart-drawer" class="drawer" aria-label="Carrito de compras">
+    <div class="drawer-head">
+      <h2>Tu Carrito</h2>
+      <button id="close-cart-btn" class="drawer-close" aria-label="Cerrar">&times;</button>
     </div>
 
-    <div class="cart-footer">
-      <div class="cart-total">
-        <span>Total:</span>
+    <div id="cart-items" class="drawer-items">
+      <p class="empty-state">Tu carrito está vacío.</p>
+    </div>
+
+    <div class="drawer-foot">
+      <div class="total-row">
+        <span>Total</span>
         <span id="cart-total-price">$0</span>
       </div>
-      <button id="whatsapp-checkout-btn" class="btn-whatsapp">
+      <button id="whatsapp-checkout-btn" class="btn-wa">
         Finalizar pedido por WhatsApp
       </button>
     </div>
   </aside>
 
-  <!-- Fondo oscuro al abrir el carrito -->
-  <div id="overlay" class="overlay"></div>
+  <div id="overlay" class="backdrop"></div>
+
+  <footer class="footer">
+    <p>
+      <strong>LIA STORE</strong> · Instagram:
+      <a href="https://www.instagram.com/lia_store46/" target="_blank" rel="noopener noreferrer">@lia_store46</a>
+    </p>
+  </footer>
 
   <script src="app.js"></script>
 </body>
