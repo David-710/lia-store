@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>LIA-STORE | Bolsos Exclusivos</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <!-- Barra de navegación -->
+  <header class="navbar">
+    <div class="logo">LIA-STORE</div>
+    <button id="open-cart-btn" class="cart-btn">
+      Carrito (<span id="cart-count">0</span>)
+    </button>
+  </header>
+
+  <!-- Banner Principal -->
+  <section class="hero">
+    <h1>Encuentra el bolso ideal para tu estilo</h1>
+    <p>Diseños exclusivos, elegantes y versátiles para cada ocasión.</p>
+    <a href="#catalogo" class="btn-primary">Ver Colección</a>
+  </section>
+
+  <!-- Filtros y Catálogo -->
+  <main id="catalogo" class="container">
+    <div class="filters">
+      <button class="filter-btn active" data-category="todos">Todos</button>
+      <button class="filter-btn" data-category="manos-libres">Manos Libres</button>
+      <button class="filter-btn" data-category="tote">Tote Bags</button>
+      <button class="filter-btn" data-category="mochilas">Mochilas</button>
+      <button class="filter-btn" data-category="fiesta">Fiesta</button>
+    </div>
+
+    <div id="products-grid" class="products-grid">
+      <!-- Los productos se cargan dinámicamente desde app.js -->
+    </div>
+  </main>
+
+  <!-- Panel lateral del Carrito -->
+  <aside id="cart-drawer" class="cart-drawer">
+    <div class="cart-header">
+      <h2>Tu Carrito</h2>
+      <button id="close-cart-btn" class="close-btn">&times;</button>
+    </div>
+    
+    <div id="cart-items" class="cart-items">
+      <p class="empty-msg">Tu carrito está vacío.</p>
+    </div>
+
+    <div class="cart-footer">
+      <div class="cart-total">
+        <span>Total:</span>
+        <span id="cart-total-price">$0</span>
+      </div>
+      <button id="whatsapp-checkout-btn" class="btn-whatsapp">
+        Finalizar pedido por WhatsApp
+      </button>
+    </div>
+  </aside>
+
+  <!-- Fondo oscuro al abrir el carrito -->
+  <div id="overlay" class="overlay"></div>
+
+  <script src="app.js"></script>
+</body>
+</html>
