@@ -1,0 +1,395 @@
+<!DOCTYPE html>
+<html lang="es-CO">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>LIA STORE | Bolsos &amp; Accesorios de Lujo</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500;1,600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- Barra superior de anuncios -->
+  <div class="announcement">
+    <span>LIA STORE</span> · Envíos a toda Colombia · Instagram
+    <a href="https://www.instagram.com/lia_store46/" target="_blank" rel="noopener noreferrer">@lia_store46</a>
+    · Pedidos directos por WhatsApp
+  </div>
+
+  <!-- Header fijo -->
+  <header class="header">
+    <div class="container nav-wrap">
+      <a href="#inicio" class="brand">
+        <img
+          src="logo-lia.png"
+          alt="Logo LIA STORE"
+          class="brand-logo"
+          onerror="this.style.display='none'"
+        />
+        <div class="brand-text">
+          <span class="brand-name">LIA STORE</span>
+          <span class="brand-sub">Bolsos &amp; Accesorios</span>
+        </div>
+      </a>
+
+      <nav class="nav-menu" aria-label="Navegación principal">
+        <a href="#colecciones">Estilos</a>
+        <a href="#coleccion">Catálogo</a>
+        <a href="#lookbook">Lookbook</a>
+        <a href="#nosotros">Cómo comprar</a>
+      </nav>
+
+      <div class="nav-actions">
+        <button id="open-cart-btn" class="cart-trigger" type="button" aria-label="Abrir carrito">
+          <span class="cart-icon">🛍️</span>
+          <span>Carrito</span>
+          <span id="cart-count" class="cart-pill">0</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Hero Editorial con Modelo -->
+  <section id="inicio" class="hero">
+    <div class="hero-media">
+      <img
+        src="https://images.unsplash.com/photo-1483985988355-763728e1935b?auto=format&fit=crop&w=1800&q=85"
+        alt="Modelo con bolso de colección LIA STORE"
+        class="hero-bg"
+      />
+      <div class="hero-overlay"></div>
+    </div>
+
+    <div class="container hero-content">
+      <div class="hero-copy-box">
+        <span class="eyebrow">Nueva Temporada · Colección Editorial</span>
+        <h1>Bolsos que elevan <em>tu esencia</em></h1>
+        <p class="hero-copy">
+          Siluetas atemporales, texturas suaves y acabados seleccionados para acompañarte
+          del día a la noche. Arma tu pedido y envíalo listo por WhatsApp.
+        </p>
+
+        <div class="hero-btns">
+          <a href="#coleccion" class="btn btn-primary">Explorar Catálogo</a>
+          <a href="#lookbook" class="btn btn-ghost">Ver Lookbook</a>
+        </div>
+
+        <div class="hero-metrics">
+          <div>
+            <strong>+10 Modelos</strong>
+            <span>Edición seleccionada</span>
+          </div>
+          <div>
+            <strong>Atención 1 a 1</strong>
+            <span>Asesoría por WhatsApp</span>
+          </div>
+          <div>
+            <strong>@lia_store46</strong>
+            <span>Comunidad en Instagram</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="hero-editorial-card">
+        <img
+          src="https://images.unsplash.com/photo-1590874103328-eac38a683ce7?auto=format&fit=crop&w=700&q=85"
+          alt="Detalle de bolso editorial"
+          class="editorial-thumb"
+        />
+        <div class="editorial-card-body">
+          <span class="editorial-tag">Destacado de la semana</span>
+          <h3>Colección Esenciales</h3>
+          <p>Diseños versátiles pensados para complementar cada outfit.</p>
+          <a href="#coleccion" class="editorial-link">Descubrir piezas →</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Tarjetas Visuales por Categoría -->
+  <section id="colecciones" class="section categories-section">
+    <div class="container">
+      <div class="section-head">
+        <div>
+          <span class="section-kicker">Explora por estilo</span>
+          <h2>Nuestras Categorías</h2>
+        </div>
+        <p class="section-desc">Elige tu silueta favorita y filtra el catálogo al instante.</p>
+      </div>
+
+      <div class="category-cards">
+        <button type="button" class="cat-card" data-jump-category="manos-libres">
+          <img
+            src="https://images.unsplash.com/photo-1548036328-c9fa89d128fa?auto=format&fit=crop&w=800&q=80"
+            alt="Bolsos Manos Libres"
+            loading="lazy"
+          />
+          <div class="cat-card-overlay">
+            <span>Ligeros &amp; diarios</span>
+            <h3>Manos Libres</h3>
+          </div>
+        </button>
+
+        <button type="button" class="cat-card" data-jump-category="tote">
+          <img
+            src="https://images.unsplash.com/photo-1584917865442-de89df76afd3?auto=format&fit=crop&w=800&q=80"
+            alt="Tote Bags"
+            loading="lazy"
+          />
+          <div class="cat-card-overlay">
+            <span>Espaciosos &amp; chic</span>
+            <h3>Tote Bags</h3>
+          </div>
+        </button>
+
+        <button type="button" class="cat-card" data-jump-category="mochilas">
+          <img
+            src="https://images.unsplash.com/photo-1553062407-98eeb64c6a62?auto=format&fit=crop&w=800&q=80"
+            alt="Mochilas Urbanas"
+            loading="lazy"
+          />
+          <div class="cat-card-overlay">
+            <span>Comodidad urbana</span>
+            <h3>Mochilas</h3>
+          </div>
+        </button>
+
+        <button type="button" class="cat-card" data-jump-category="fiesta">
+          <img
+            src="https://images.unsplash.com/photo-1566150905458-1bf1fc113f0d?auto=format&fit=crop&w=800&q=80"
+            alt="Bolsos de Fiesta"
+            loading="lazy"
+          />
+          <div class="cat-card-overlay">
+            <span>Noches &amp; eventos</span>
+            <h3>Fiesta</h3>
+          </div>
+        </button>
+      </div>
+    </div>
+  </section>
+
+  <!-- Catálogo Principal -->
+  <main id="coleccion" class="section catalog-section">
+    <div class="container">
+      <div class="section-head">
+        <div>
+          <span class="section-kicker">Tienda Online</span>
+          <h2>Catálogo de Bolsos</h2>
+        </div>
+        <p class="section-desc">
+          Haz clic en cualquier bolso para ver detalles o agrégalo directo a tu carrito.
+        </p>
+      </div>
+
+      <!-- Barra de herramientas: filtros + buscador + orden -->
+      <div class="catalog-toolbar">
+        <div class="filter-bar" role="tablist" aria-label="Filtrar por categoría">
+          <button class="filter-btn active" data-category="todos" type="button">Todos</button>
+          <button class="filter-btn" data-category="manos-libres" type="button">Manos Libres</button>
+          <button class="filter-btn" data-category="tote" type="button">Tote Bags</button>
+          <button class="filter-btn" data-category="mochilas" type="button">Mochilas</button>
+          <button class="filter-btn" data-category="fiesta" type="button">Fiesta</button>
+        </div>
+
+        <div class="toolbar-controls">
+          <div class="search-wrap">
+            <span class="search-ico">🔍</span>
+            <input
+              type="text"
+              id="search-input"
+              placeholder="Buscar bolso..."
+              autocomplete="off"
+            />
+          </div>
+          <select id="sort-select" aria-label="Ordenar productos">
+            <option value="destacados">Ordenar: Destacados</option>
+            <option value="precio-asc">Precio: Menor a mayor</option>
+            <option value="precio-desc">Precio: Mayor a menor</option>
+          </select>
+        </div>
+      </div>
+
+      <div id="products-grid" class="products-grid"></div>
+    </div>
+  </main>
+
+  <!-- Lookbook Editorial: Modelos con Bolsos -->
+  <section id="lookbook" class="section lookbook-section">
+    <div class="container">
+      <div class="section-head">
+        <div>
+          <span class="section-kicker">Editorial · Inspiración</span>
+          <h2>Lookbook LIA STORE</h2>
+        </div>
+        <a
+          href="https://www.instagram.com/lia_store46/"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="btn btn-outline"
+        >
+          Seguir @lia_store46 ↗
+        </a>
+      </div>
+
+      <div class="lookbook-grid">
+        <figure class="look-item look-tall">
+          <img
+            src="https://images.unsplash.com/photo-1515886657613-9f3515b0c78f?auto=format&fit=crop&w=900&q=85"
+            alt="Modelo luciendo outfit urbano con bolso"
+            loading="lazy"
+          />
+          <figcaption><span>Street Chic</span><strong>Estilo Urbano</strong></figcaption>
+        </figure>
+
+        <figure class="look-item">
+          <img
+            src="https://images.unsplash.com/photo-1594223274512-ad4803739b7c?auto=format&fit=crop&w=900&q=85"
+            alt="Bolso minimalista en tono neutro"
+            loading="lazy"
+          />
+          <figcaption><span>Minimal</span><strong>Tonos Neutros</strong></figcaption>
+        </figure>
+
+        <figure class="look-item">
+          <img
+            src="https://images.unsplash.com/photo-1566150905458-1bf1fc113f0d?auto=format&fit=crop&w=900&q=85"
+            alt="Bolso de mano elegante para noche"
+            loading="lazy"
+          />
+          <figcaption><span>Evening</span><strong>Noche &amp; Gala</strong></figcaption>
+        </figure>
+
+        <figure class="look-item look-wide">
+          <img
+            src="https://images.unsplash.com/photo-1490481651871-ab68de25d43d?auto=format&fit=crop&w=1200&q=85"
+            alt="Editorial de moda femenina y accesorios"
+            loading="lazy"
+          />
+          <figcaption><span>Editorial</span><strong>Curaduría LIA STORE</strong></figcaption>
+        </figure>
+
+        <figure class="look-item">
+          <img
+            src="https://images.unsplash.com/photo-1591561954557-26941169b49e?auto=format&fit=crop&w=900&q=85"
+            alt="Modelo sosteniendo bolso estructurado"
+            loading="lazy"
+          />
+          <figcaption><span>Esenciales</span><strong>Día a Día</strong></figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <!-- Cómo Comprar -->
+  <section id="nosotros" class="section value-band">
+    <div class="container">
+      <div class="section-head centered">
+        <span class="section-kicker">Compra fácil y segura</span>
+        <h2>Tu bolso ideal en 3 pasos</h2>
+      </div>
+
+      <div class="value-grid">
+        <div class="value-box">
+          <span class="value-num">01</span>
+          <h3>Elige tu modelo</h3>
+          <p>Explora las categorías, abre la vista rápida y selecciona los bolsos que van con tu estilo.</p>
+        </div>
+        <div class="value-box">
+          <span class="value-num">02</span>
+          <h3>Arma tu carrito</h3>
+          <p>Ajusta cantidades y revisa el total en pesos colombianos actualizado al instante.</p>
+        </div>
+        <div class="value-box">
+          <span class="value-num">03</span>
+          <h3>Pide por WhatsApp</h3>
+          <p>Envía tu resumen con un clic para confirmar disponibilidad, pago y envío directo.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Modal Vista Rápida de Producto -->
+  <div id="quickview-modal" class="modal-backdrop" role="dialog" aria-modal="true" aria-hidden="true">
+    <div class="modal-card">
+      <button id="close-quickview" class="modal-close" type="button" aria-label="Cerrar">&times;</button>
+      <div class="modal-grid">
+        <div class="modal-media">
+          <img id="qv-img" src="" alt="" />
+        </div>
+        <div class="modal-info">
+          <span id="qv-badge" class="qv-badge"></span>
+          <h3 id="qv-title"></h3>
+          <p id="qv-price" class="qv-price"></p>
+          <p id="qv-desc" class="qv-desc"></p>
+
+          <ul class="qv-perks">
+            <li>✓ Empaque cuidado listo para regalo</li>
+            <li>✓ Asesoría personalizada por WhatsApp</li>
+            <li>✓ Envíos nacionales seguros</li>
+          </ul>
+
+          <button id="qv-add-btn" class="btn btn-primary btn-block" type="button">
+            Agregar al carrito
+          </button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Drawer Carrito -->
+  <aside id="cart-drawer" class="drawer" aria-label="Carrito de compras">
+    <div class="drawer-head">
+      <div>
+        <h2>Tu Carrito</h2>
+        <span class="drawer-sub">LIA STORE · Pedido directo</span>
+      </div>
+      <button id="close-cart-btn" class="drawer-close" type="button" aria-label="Cerrar">&times;</button>
+    </div>
+
+    <div id="cart-items" class="drawer-items">
+      <p class="empty-state">Tu carrito está vacío.</p>
+    </div>
+
+    <div class="drawer-foot">
+      <div class="total-row">
+        <span>Total estimado</span>
+        <strong id="cart-total-price">$0</strong>
+      </div>
+      <div class="drawer-actions">
+        <button id="clear-cart-btn" class="btn btn-outline" type="button">Vaciar</button>
+        <button id="whatsapp-checkout-btn" class="btn btn-wa" type="button">
+          Finalizar por WhatsApp
+        </button>
+      </div>
+    </div>
+  </aside>
+
+  <div id="overlay" class="backdrop"></div>
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container footer-inner">
+      <div>
+        <strong class="footer-brand">LIA STORE</strong>
+        <p>Bolsos &amp; Accesorios pensados para acompañar tu esencia.</p>
+      </div>
+      <div class="footer-links">
+        <a href="https://www.instagram.com/lia_store46/" target="_blank" rel="noopener noreferrer">
+          Instagram @lia_store46
+        </a>
+        <a href="https://wa.me/573144606534" target="_blank" rel="noopener noreferrer">
+          WhatsApp Directo
+        </a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
