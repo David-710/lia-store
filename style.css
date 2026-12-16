@@ -1,22 +1,29 @@
 /* =========================================================
-   LIA STORE - LUXURY EDITORIAL BOUTIQUE THEME
+   LIA STORE - PASTEL LUXURY BOUTIQUE THEME
+   Paleta: Rosa Empolvado, Lavanda Suave, Durazno Champagne y Ciruela Profunda
    ========================================================= */
 
 :root {
-  --bg: #faf7f2;
-  --surface: #ffffff;
-  --surface-soft: #f3ede4;
-  --ink: #171412;
-  --ink-soft: #5c534b;
-  --gold: #c5a059;
-  --gold-dark: #a6823c;
-  --border: #e7ded2;
-  --danger: #a63434;
-  --wa: #1c854e;
-  --radius: 18px;
-  --radius-sm: 12px;
-  --shadow: 0 14px 36px rgba(23, 20, 18, 0.08);
-  --shadow-lg: 0 24px 60px rgba(23, 20, 18, 0.16);
+  --bg: #fdf6f8;
+  --bg-blush: #f9eaf0;
+  --bg-lilac: #f3edf8;
+  --bg-peach: #fbf0e8;
+  --surface: #fffbfc;
+  --surface-soft: #f5e5ec;
+  --ink: #3a2430;
+  --ink-soft: #755967;
+  --accent: #c97a92;
+  --accent-deep: #a95c75;
+  --accent-soft: #f6dce5;
+  --gold: #d6a985;
+  --gold-soft: #f7e6d7;
+  --border: #edd6df;
+  --danger: #b54556;
+  --wa: #219653;
+  --radius: 20px;
+  --radius-sm: 14px;
+  --shadow: 0 14px 36px rgba(122, 68, 92, 0.09);
+  --shadow-lg: 0 24px 60px rgba(84, 42, 62, 0.16);
 }
 
 * {
@@ -32,6 +39,11 @@ html {
 body {
   font-family: "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, sans-serif;
   background-color: var(--bg);
+  background-image:
+    radial-gradient(circle at 10% 18%, rgba(246, 214, 226, 0.55), transparent 36%),
+    radial-gradient(circle at 88% 12%, rgba(232, 218, 246, 0.55), transparent 34%),
+    radial-gradient(circle at 50% 82%, rgba(250, 228, 212, 0.45), transparent 40%);
+  background-attachment: fixed;
   color: var(--ink);
   line-height: 1.6;
   overflow-x: hidden;
@@ -64,17 +76,17 @@ a {
    ANNOUNCEMENT & HEADER
    ========================================================= */
 .announcement {
-  background: var(--ink);
-  color: #efe9e0;
+  background: linear-gradient(90deg, #4b2d3c 0%, #633c50 50%, #4b2d3c 100%);
+  color: #fbeff3;
   text-align: center;
-  padding: 9px 16px;
+  padding: 10px 16px;
   font-size: 12.5px;
   letter-spacing: 0.4px;
 }
 
 .announcement span,
 .announcement a {
-  color: var(--gold);
+  color: #f6c7d5;
   font-weight: 600;
 }
 
@@ -82,13 +94,13 @@ a {
   position: sticky;
   top: 0;
   z-index: 40;
-  background: rgba(250, 247, 242, 0.88);
-  backdrop-filter: blur(14px);
+  background: rgba(253, 246, 248, 0.86);
+  backdrop-filter: blur(16px);
   border-bottom: 1px solid var(--border);
 }
 
 .nav-wrap {
-  height: 74px;
+  height: 76px;
   display: flex;
   align-items: center;
   justify-content: space-between;
@@ -106,7 +118,8 @@ a {
   height: 44px;
   border-radius: 50%;
   object-fit: cover;
-  border: 1.5px solid var(--gold);
+  border: 2px solid var(--accent);
+  box-shadow: 0 4px 12px rgba(201, 122, 146, 0.25);
 }
 
 .brand-text {
@@ -116,17 +129,18 @@ a {
 
 .brand-name {
   font-family: "Cormorant Garamond", serif;
-  font-size: 22px;
+  font-size: 23px;
   font-weight: 700;
   letter-spacing: 2px;
   line-height: 1;
+  color: var(--ink);
 }
 
 .brand-sub {
   font-size: 10px;
   text-transform: uppercase;
   letter-spacing: 2px;
-  color: var(--ink-soft);
+  color: var(--accent-deep);
   margin-top: 3px;
 }
 
@@ -145,32 +159,33 @@ a {
 }
 
 .nav-menu a:hover {
-  color: var(--ink);
+  color: var(--accent-deep);
 }
 
 .cart-trigger {
   display: inline-flex;
   align-items: center;
   gap: 8px;
-  padding: 10px 16px;
+  padding: 10px 18px;
   border-radius: 999px;
-  border: 1px solid var(--ink);
-  background: var(--ink);
+  border: 1px solid rgba(201, 122, 146, 0.35);
+  background: linear-gradient(135deg, #4b2d3c, #693f54);
   color: #fff;
   font-family: inherit;
   font-size: 13.5px;
   font-weight: 600;
   cursor: pointer;
-  transition: transform 0.2s, background 0.2s;
+  box-shadow: 0 8px 20px rgba(75, 45, 60, 0.18);
+  transition: transform 0.2s, box-shadow 0.2s;
 }
 
 .cart-trigger:hover {
   transform: translateY(-1px);
-  background: #2b2622;
+  box-shadow: 0 10px 24px rgba(75, 45, 60, 0.26);
 }
 
 .cart-pill {
-  background: var(--gold);
+  background: #f6c7d5;
   color: var(--ink);
   min-width: 22px;
   height: 22px;
@@ -203,35 +218,37 @@ a {
 }
 
 .btn-primary {
-  background: var(--ink);
+  background: linear-gradient(135deg, #c97a92, #b3627b);
   color: #fff;
+  box-shadow: 0 10px 24px rgba(179, 98, 123, 0.28);
 }
 
 .btn-primary:hover {
-  background: #2d2723;
-  transform: translateY(-1px);
+  filter: brightness(1.05);
+  transform: translateY(-2px);
 }
 
 .btn-ghost {
-  background: rgba(255, 255, 255, 0.14);
+  background: rgba(255, 245, 248, 0.18);
   color: #fff;
-  border-color: rgba(255, 255, 255, 0.45);
+  border-color: rgba(246, 199, 213, 0.65);
   backdrop-filter: blur(8px);
 }
 
 .btn-ghost:hover {
-  background: #fff;
+  background: #fff5f8;
   color: var(--ink);
 }
 
 .btn-outline {
-  background: transparent;
+  background: var(--surface);
   color: var(--ink);
   border-color: var(--border);
 }
 
 .btn-outline:hover {
-  border-color: var(--ink);
+  border-color: var(--accent);
+  background: var(--bg-blush);
 }
 
 .btn-wa {
@@ -277,10 +294,10 @@ a {
   position: absolute;
   inset: 0;
   background: linear-gradient(
-    95deg,
-    rgba(23, 20, 18, 0.86) 0%,
-    rgba(23, 20, 18, 0.62) 52%,
-    rgba(23, 20, 18, 0.28) 100%
+    100deg,
+    rgba(62, 34, 49, 0.88) 0%,
+    rgba(88, 52, 72, 0.68) 52%,
+    rgba(182, 120, 145, 0.34) 100%
   );
 }
 
@@ -295,7 +312,7 @@ a {
 
 .eyebrow {
   display: inline-block;
-  color: var(--gold);
+  color: #f8cad8;
   font-size: 12px;
   font-weight: 700;
   text-transform: uppercase;
@@ -310,12 +327,12 @@ a {
 }
 
 .hero-copy-box h1 em {
-  color: var(--gold);
+  color: #f9cddb;
   font-style: italic;
 }
 
 .hero-copy {
-  color: rgba(255, 255, 255, 0.84);
+  color: rgba(255, 244, 248, 0.88);
   font-size: 15.5px;
   max-width: 540px;
   margin-bottom: 28px;
@@ -333,23 +350,25 @@ a {
   flex-wrap: wrap;
   gap: 28px;
   padding-top: 22px;
-  border-top: 1px solid rgba(255, 255, 255, 0.18);
+  border-top: 1px solid rgba(248, 202, 216, 0.25);
   color: #fff;
 }
 
 .hero-metrics strong {
   display: block;
   font-size: 15px;
+  color: #fce2ea;
 }
 
 .hero-metrics span {
   font-size: 12.5px;
-  color: rgba(255, 255, 255, 0.7);
+  color: rgba(255, 240, 245, 0.78);
 }
 
 .hero-editorial-card {
-  background: rgba(255, 255, 255, 0.94);
-  backdrop-filter: blur(12px);
+  background: rgba(255, 249, 251, 0.94);
+  backdrop-filter: blur(14px);
+  border: 1px solid rgba(246, 214, 226, 0.8);
   border-radius: var(--radius);
   overflow: hidden;
   box-shadow: var(--shadow-lg);
@@ -372,12 +391,13 @@ a {
   font-weight: 700;
   text-transform: uppercase;
   letter-spacing: 1.5px;
-  color: var(--gold-dark);
+  color: var(--accent-deep);
 }
 
 .editorial-card-body h3 {
   font-size: 24px;
   margin: 4px 0 6px;
+  color: var(--ink);
 }
 
 .editorial-card-body p {
@@ -389,7 +409,7 @@ a {
 .editorial-link {
   font-size: 13px;
   font-weight: 700;
-  color: var(--ink);
+  color: var(--accent-deep);
 }
 
 /* =========================================================
@@ -420,12 +440,13 @@ a {
   font-weight: 700;
   text-transform: uppercase;
   letter-spacing: 2.2px;
-  color: var(--gold-dark);
+  color: var(--accent-deep);
   margin-bottom: 6px;
 }
 
 .section-head h2 {
   font-size: clamp(2rem, 3.6vw, 2.9rem);
+  color: var(--ink);
 }
 
 .section-desc {
@@ -437,6 +458,10 @@ a {
 /* =========================================================
    CATEGORY VISUAL CARDS
    ========================================================= */
+.categories-section {
+  background: linear-gradient(180deg, rgba(249, 234, 240, 0.55) 0%, rgba(253, 246, 248, 0.2) 100%);
+}
+
 .category-cards {
   display: grid;
   grid-template-columns: repeat(4, 1fr);
@@ -448,7 +473,8 @@ a {
   height: 270px;
   border-radius: var(--radius);
   overflow: hidden;
-  border: none;
+  border: 2px solid rgba(255, 255, 255, 0.85);
+  box-shadow: var(--shadow);
   cursor: pointer;
   padding: 0;
   text-align: left;
@@ -468,7 +494,7 @@ a {
 .cat-card-overlay {
   position: absolute;
   inset: 0;
-  background: linear-gradient(to top, rgba(23, 20, 18, 0.78), rgba(23, 20, 18, 0.08));
+  background: linear-gradient(to top, rgba(64, 35, 50, 0.8), rgba(169, 92, 117, 0.08));
   display: flex;
   flex-direction: column;
   justify-content: flex-end;
@@ -480,7 +506,7 @@ a {
   font-size: 11.5px;
   letter-spacing: 1px;
   text-transform: uppercase;
-  color: var(--gold);
+  color: #f8cad8;
 }
 
 .cat-card-overlay h3 {
@@ -492,7 +518,7 @@ a {
    CATALOG TOOLBAR & PRODUCTS GRID
    ========================================================= */
 .catalog-section {
-  background: var(--surface);
+  background: linear-gradient(135deg, #f9edf2 0%, #f5effa 50%, #fcf2ea 100%);
   border-top: 1px solid var(--border);
   border-bottom: 1px solid var(--border);
 }
@@ -516,7 +542,7 @@ a {
   padding: 9px 18px;
   border-radius: 999px;
   border: 1px solid var(--border);
-  background: var(--bg);
+  background: rgba(255, 251, 252, 0.9);
   color: var(--ink-soft);
   font-family: inherit;
   font-size: 13px;
@@ -526,14 +552,16 @@ a {
 }
 
 .filter-btn:hover {
-  border-color: var(--ink);
+  border-color: var(--accent);
   color: var(--ink);
+  background: var(--accent-soft);
 }
 
 .filter-btn.active {
-  background: var(--ink);
-  border-color: var(--ink);
+  background: linear-gradient(135deg, #c97a92, #a95c75);
+  border-color: transparent;
   color: #fff;
+  box-shadow: 0 6px 16px rgba(169, 92, 117, 0.25);
 }
 
 .toolbar-controls {
@@ -552,7 +580,7 @@ a {
   top: 50%;
   transform: translateY(-50%);
   font-size: 13px;
-  opacity: 0.65;
+  opacity: 0.7;
 }
 
 .search-wrap input,
@@ -560,7 +588,7 @@ a {
   padding: 10px 14px;
   border-radius: 999px;
   border: 1px solid var(--border);
-  background: var(--bg);
+  background: rgba(255, 251, 252, 0.95);
   color: var(--ink);
   font-family: inherit;
   font-size: 13px;
@@ -568,13 +596,13 @@ a {
 
 .search-wrap input {
   padding-left: 36px;
-  width: 210px;
+  width: 215px;
 }
 
 .search-wrap input:focus,
 #sort-select:focus {
   outline: none;
-  border-color: var(--ink);
+  border-color: var(--accent);
 }
 
 .products-grid {
@@ -584,18 +612,20 @@ a {
 }
 
 .product-card {
-  background: var(--bg);
+  background: var(--surface);
   border: 1px solid var(--border);
   border-radius: var(--radius);
   overflow: hidden;
   display: flex;
   flex-direction: column;
-  transition: transform 0.25s ease, box-shadow 0.25s ease;
+  box-shadow: 0 8px 24px rgba(122, 68, 92, 0.05);
+  transition: transform 0.25s ease, box-shadow 0.25s ease, border-color 0.25s ease;
 }
 
 .product-card:hover {
   transform: translateY(-5px);
   box-shadow: var(--shadow);
+  border-color: #dfbac8;
 }
 
 .product-media {
@@ -621,13 +651,14 @@ a {
   position: absolute;
   top: 12px;
   left: 12px;
-  background: rgba(23, 20, 18, 0.85);
-  color: #fff;
+  background: rgba(75, 45, 60, 0.86);
+  color: #fce7ee;
   font-size: 11px;
   font-weight: 600;
   letter-spacing: 0.5px;
-  padding: 5px 11px;
+  padding: 5px 12px;
   border-radius: 999px;
+  backdrop-filter: blur(6px);
 }
 
 .quickview-pill {
@@ -636,11 +667,11 @@ a {
   left: 50%;
   transform: translateX(-50%) translateY(10px);
   opacity: 0;
-  background: rgba(255, 255, 255, 0.94);
+  background: rgba(255, 249, 251, 0.95);
   color: var(--ink);
-  border: none;
+  border: 1px solid var(--border);
   border-radius: 999px;
-  padding: 7px 14px;
+  padding: 7px 16px;
   font-size: 12px;
   font-weight: 600;
   cursor: pointer;
@@ -665,7 +696,7 @@ a {
   font-size: 11px;
   text-transform: uppercase;
   letter-spacing: 1.2px;
-  color: var(--gold-dark);
+  color: var(--accent-deep);
   font-weight: 700;
 }
 
@@ -698,20 +729,20 @@ a {
 }
 
 .btn-add {
-  padding: 9px 15px;
+  padding: 9px 16px;
   border-radius: 999px;
   border: none;
-  background: var(--ink);
+  background: linear-gradient(135deg, #4b2d3c, #693f54);
   color: #fff;
   font-family: inherit;
   font-size: 12.5px;
   font-weight: 600;
   cursor: pointer;
-  transition: background 0.2s, transform 0.15s;
+  transition: background 0.2s, transform 0.15s, filter 0.2s;
 }
 
 .btn-add:hover {
-  background: var(--gold-dark);
+  background: linear-gradient(135deg, #c97a92, #a95c75);
 }
 
 .btn-add:active {
@@ -721,6 +752,10 @@ a {
 /* =========================================================
    LOOKBOOK EDITORIAL GRID
    ========================================================= */
+.lookbook-section {
+  background: linear-gradient(180deg, rgba(243, 237, 248, 0.45) 0%, rgba(251, 240, 232, 0.55) 100%);
+}
+
 .lookbook-grid {
   display: grid;
   grid-template-columns: repeat(4, 1fr);
@@ -733,6 +768,8 @@ a {
   border-radius: var(--radius);
   overflow: hidden;
   background: var(--surface-soft);
+  border: 2px solid rgba(255, 255, 255, 0.85);
+  box-shadow: var(--shadow);
 }
 
 .look-tall {
@@ -757,7 +794,7 @@ a {
 .look-item figcaption {
   position: absolute;
   inset: 0;
-  background: linear-gradient(to top, rgba(23, 20, 18, 0.72), transparent 55%);
+  background: linear-gradient(to top, rgba(62, 34, 49, 0.78), transparent 55%);
   display: flex;
   flex-direction: column;
   justify-content: flex-end;
@@ -769,7 +806,7 @@ a {
   font-size: 11px;
   letter-spacing: 1.5px;
   text-transform: uppercase;
-  color: var(--gold);
+  color: #f8cad8;
 }
 
 .look-item figcaption strong {
@@ -779,15 +816,19 @@ a {
 }
 
 /* =========================================================
-   VALUE BAND
+   VALUE BAND (PASTEL SUAVE EN VEZ DE NEGRO)
    ========================================================= */
 .value-band {
-  background: var(--ink);
+  background: linear-gradient(135deg, #4b2d3c 0%, #5e384b 55%, #472a39 100%);
   color: #fff;
 }
 
 .value-band .section-kicker {
-  color: var(--gold);
+  color: #f6c7d5;
+}
+
+.value-band .section-head h2 {
+  color: #fff;
 }
 
 .value-grid {
@@ -797,16 +838,17 @@ a {
 }
 
 .value-box {
-  background: rgba(255, 255, 255, 0.04);
-  border: 1px solid rgba(255, 255, 255, 0.1);
+  background: rgba(255, 240, 246, 0.08);
+  border: 1px solid rgba(246, 199, 213, 0.24);
   border-radius: var(--radius);
   padding: 28px;
+  backdrop-filter: blur(6px);
 }
 
 .value-num {
   font-family: "Cormorant Garamond", serif;
-  font-size: 32px;
-  color: var(--gold);
+  font-size: 34px;
+  color: #f6c7d5;
   display: block;
   margin-bottom: 10px;
 }
@@ -814,11 +856,12 @@ a {
 .value-box h3 {
   font-size: 24px;
   margin-bottom: 8px;
+  color: #fff;
 }
 
 .value-box p {
   font-size: 14px;
-  color: rgba(255, 255, 255, 0.72);
+  color: rgba(255, 242, 247, 0.8);
 }
 
 /* =========================================================
@@ -828,8 +871,8 @@ a {
   position: fixed;
   inset: 0;
   z-index: 80;
-  background: rgba(23, 20, 18, 0.62);
-  backdrop-filter: blur(4px);
+  background: rgba(58, 36, 48, 0.56);
+  backdrop-filter: blur(5px);
   display: none;
   align-items: center;
   justify-content: center;
@@ -845,6 +888,7 @@ a {
   width: 100%;
   max-width: 780px;
   background: var(--surface);
+  border: 1px solid var(--border);
   border-radius: var(--radius);
   overflow: hidden;
   box-shadow: var(--shadow-lg);
@@ -858,8 +902,8 @@ a {
   width: 36px;
   height: 36px;
   border-radius: 50%;
-  border: none;
-  background: rgba(250, 247, 242, 0.92);
+  border: 1px solid var(--border);
+  background: rgba(255, 249, 251, 0.94);
   color: var(--ink);
   font-size: 22px;
   cursor: pointer;
@@ -886,6 +930,7 @@ a {
   display: flex;
   flex-direction: column;
   justify-content: center;
+  background: linear-gradient(180deg, #fffbfc 0%, #fcf2f5 100%);
 }
 
 .qv-badge {
@@ -895,8 +940,11 @@ a {
   font-weight: 700;
   text-transform: uppercase;
   letter-spacing: 1.5px;
-  color: var(--gold-dark);
-  margin-bottom: 8px;
+  color: var(--accent-deep);
+  background: var(--accent-soft);
+  padding: 4px 12px;
+  border-radius: 999px;
+  margin-bottom: 10px;
 }
 
 .modal-info h3 {
@@ -907,6 +955,7 @@ a {
 .qv-price {
   font-size: 20px;
   font-weight: 700;
+  color: var(--accent-deep);
   margin-bottom: 14px;
 }
 
@@ -932,8 +981,8 @@ a {
 .backdrop {
   position: fixed;
   inset: 0;
-  background: rgba(23, 20, 18, 0.5);
-  backdrop-filter: blur(3px);
+  background: rgba(58, 36, 48, 0.45);
+  backdrop-filter: blur(4px);
   z-index: 60;
   opacity: 0;
   pointer-events: none;
@@ -958,7 +1007,7 @@ a {
   flex-direction: column;
   transform: translateX(100%);
   transition: transform 0.28s ease;
-  box-shadow: -16px 0 40px rgba(23, 20, 18, 0.18);
+  box-shadow: -16px 0 40px rgba(58, 36, 48, 0.18);
 }
 
 .drawer.open {
@@ -967,7 +1016,7 @@ a {
 
 .drawer-head {
   padding: 20px 22px;
-  background: var(--surface);
+  background: linear-gradient(135deg, #fffbfc, #faecf1);
   border-bottom: 1px solid var(--border);
   display: flex;
   align-items: center;
@@ -980,7 +1029,7 @@ a {
 
 .drawer-sub {
   font-size: 12px;
-  color: var(--ink-soft);
+  color: var(--accent-deep);
 }
 
 .drawer-close {
@@ -988,7 +1037,8 @@ a {
   height: 36px;
   border-radius: 50%;
   border: 1px solid var(--border);
-  background: var(--bg);
+  background: var(--surface);
+  color: var(--ink);
   font-size: 22px;
   cursor: pointer;
 }
@@ -1058,7 +1108,7 @@ a {
   align-items: center;
   border: 1px solid var(--border);
   border-radius: 999px;
-  background: var(--bg);
+  background: var(--bg-blush);
 }
 
 .qty-btn {
@@ -1066,6 +1116,7 @@ a {
   height: 28px;
   border: none;
   background: transparent;
+  color: var(--ink);
   font-weight: 700;
   cursor: pointer;
 }
@@ -1103,6 +1154,7 @@ a {
 
 .total-row strong {
   font-size: 20px;
+  color: var(--accent-deep);
 }
 
 .drawer-actions {
@@ -1121,9 +1173,9 @@ a {
   opacity: 0;
   pointer-events: none;
   z-index: 90;
-  background: var(--ink);
+  background: #4b2d3c;
   color: #fff;
-  padding: 11px 20px;
+  padding: 11px 22px;
   border-radius: 999px;
   font-size: 13.5px;
   font-weight: 500;
@@ -1137,8 +1189,8 @@ a {
 }
 
 .footer {
-  background: #110f0d;
-  color: rgba(255, 255, 255, 0.72);
+  background: #351f2a;
+  color: rgba(255, 240, 246, 0.78);
   padding: 36px 0;
   font-size: 13.5px;
 }
@@ -1154,7 +1206,7 @@ a {
 .footer-brand {
   font-family: "Cormorant Garamond", serif;
   font-size: 22px;
-  color: var(--gold);
+  color: #f6c7d5;
   letter-spacing: 2px;
   display: block;
   margin-bottom: 4px;
@@ -1166,7 +1218,7 @@ a {
 }
 
 .footer-links a:hover {
-  color: var(--gold);
+  color: #f6c7d5;
 }
 
 /* =========================================================
