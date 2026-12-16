@@ -1,4 +1,4 @@
-const WHATSAPP_NUMBER = "3144606534";
+const WHATSAPP_NUMBER = "3138090397";
 const STORAGE_KEY = "lia_store_carrito_v1";
 
 const productos = [
